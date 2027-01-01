@@ -36,3 +36,14 @@ scratch/
 /worktrees/
 /.claude/settings.json
 /.claude/settings.local.json
+/development/
+
+# OS・エディタ・ログ・秘密情報
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.idea/
+.env
+.env.*
+!.env.example
